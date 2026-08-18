@@ -1,0 +1,430 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.movie-card {
+  background: var(--bg);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  color: white;
+  text-decoration: none;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+}
+
+.movie-card h3,
+.movie-card p {
+  padding: 10px;
+}
+
+.details-container{
+    padding:40px;
+    color:white;
+}
+
+.movie-header{
+    display:flex;
+    gap:40px;
+    margin-bottom:50px;
+}
+
+.movie-header img{
+    width:300px;
+    border-radius:10px;
+}
+
+.movie-info{
+    max-width:700px;
+}
+
+.movie-info h1{
+    margin-bottom:20px;
+}
+
+.movie-info p{
+    margin-bottom:15px;
+    line-height:1.6;
+}
+
+.cast-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(150px,1fr));
+    gap:20px;
+    margin-top:20px;
+    margin-bottom:50px;
+}
+
+.actor{
+    text-align:center;
+}
+
+.actor img{
+    width:100%;
+    border-radius:10px;
+}
+
+.actor p{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  background: url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80")
+    center/cover no-repeat;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.login-card {
+  position: relative;
+  z-index: 2;
+  width: 400px;
+  max-width: 90%;
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255,255,255,.15);
+  color: white;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo h1 {
+  color: #fcc00f;
+  font-size: 2.2rem;
+}
+
+.logo p {
+  color: #ddd;
+  margin-top: 8px;
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,.12);
+  color: white;
+}
+
+.input-group input::placeholder {
+  color: #bbb;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  font-size: 0.9rem;
+}
+
+.options a,
+.signup a {
+  color: #fcc00f;
+  text-decoration: none;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #fcc00f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #999406;
+}
+
+.divider {
+  text-align: center;
+  margin: 25px 0;
+  position: relative;
+}
+
+.divider span {
+  background: rgba(20,20,20,.7);
+  padding: 0 10px;
+}
+
+.social-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.social {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+}
+
+.google {
+  background: #db4437;
+}
+.google:hover {
+  background: #570808;
+}
+
+.apple {
+  background: rgb(26, 9, 138);
+}
+
+.apple:hover {
+  background: #020751;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 25px;
+  color: #ccc;
+}
+.signup-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #24dd39;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.signup-button:hover {
+  background: #024510;
+}
+
+@media (max-width: 500px) {
+  .login-card {
+    padding: 30px 24px;
+  }
+
+  .social-buttons {
+    flex-direction: column;
+  }
+
+  .options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+}
+
+.signup-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  background: url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80")
+    center/cover no-repeat;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.signup-card {
+  position: relative;
+  z-index: 2;
+  width: 400px;
+  max-width: 90%;
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255,255,255,.15);
+  color: white;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #fcc00f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #999406;
+}
+
+.divider {
+  text-align: center;
+  margin: 25px 0;
+  position: relative;
+}
+
+.divider span {
+  background: rgba(20,20,20,.7);
+  padding: 0 10px;
+}
+
+.social-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.social {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+}
+
+.google {
+  background: #db4437;
+}
+.google:hover {
+  background: #570808;
+}
+
+.apple {
+  background: rgb(26, 9, 138);
+}
+
+.apple:hover {
+  background: #020751;
+}
+
+.signup {
+  text-align: center;
+  margin-top: 25px;
+  color: #ccc;
+}
+.signups-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #24dd39;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.signups-btn:hover {
+  background: #024510;
+}
+
+
+.logins-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #fcc00f;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.logins-button:hover {
+  background: #999406;
+}
+
+.button a{
+  text-decoration: none;
+  color: white;
+}
+
+a{
+  text-decoration: none;
+  
+}
+@media (max-width: 500px) {
+  .signup-card {
+    padding: 30px 24px;
+  }
+
+  .social-buttons {
+    flex-direction: column;
+  }
+
+  .options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+}
+.form-error {
+  background: rgba(220, 38, 38, 0.15);
+  border: 1px solid #dc2626;
+  color: #fca5a5;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+  text-align: center;
+}
