@@ -59,6 +59,7 @@ body {
 
 .movie-info{
     max-width:700px;
+    color: black;
 }
 
 .movie-info h1{
@@ -236,7 +237,7 @@ body {
 }
 .signup-button {
   width: 100%;
-  padding: 14px;
+  padding: 8px;
   border: none;
   border-radius: 10px;
   background: #24dd39;
@@ -378,7 +379,7 @@ body {
 
 .logins-button {
   width: 100%;
-  padding: 14px;
+  padding: 8px;
   border: none;
   border-radius: 10px;
   background: #fcc00f;
